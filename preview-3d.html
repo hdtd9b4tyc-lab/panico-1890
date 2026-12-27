@@ -19,7 +19,7 @@
 .actions{display:flex;flex-direction:column;align-items:center;gap:9px;pointer-events:auto}
 button{border:1px solid #f1d09a99;color:#17120c;background:linear-gradient(145deg,#d2a66b,#8d5b31);font-weight:900;box-shadow:0 7px 25px #0008}
 #act{width:76px;height:76px;border-radius:50%;font-size:11px}
-#look{width:52px;height:52px;border-radius:50%;font-size:9px;color:#fff;background:#15191ecc;border-color:#ffffff66}
+#look,#sprint{width:52px;height:52px;border-radius:50%;font-size:9px;color:#fff;background:#15191ecc;border-color:#ffffff66}#sprint{background:#785334;color:#fff}
 #toast{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);background:#101318ed;border:1px solid #d6b17c99;border-radius:13px;padding:13px 18px;font-size:13px;text-align:center;display:none;max-width:85vw}
 #intro{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(#080a0dcc,#080a0df0);z-index:5}
 .panel{width:min(100%,520px);border:1px solid #d6b17c77;border-radius:22px;background:linear-gradient(145deg,#282019,#111316);padding:26px;box-shadow:0 24px 90px #000b}
@@ -37,7 +37,7 @@ button{border:1px solid #f1d09a99;color:#17120c;background:linear-gradient(145de
   <div class="objective" id="objective">Esplora Piazza Garibaldi e raggiungi il Bar Panico.</div>
  </div>
  <div id="hint">Trascina il joystick per muoverti · trascina lo schermo per guardarti intorno</div>
- <div class="controls"><div id="stick"><div id="nub"></div></div><div class="actions"><button id="act">AZIONE</button><button id="look">CAMERA</button></div></div>
+ <div class="controls"><div id="stick"><div id="nub"></div></div><div class="actions"><button id="act">AZIONE</button><button id="sprint">CORRI</button><button id="look">CAMERA</button></div></div>
  <div id="toast"></div>
 </div>
 <div id="intro"><div class="panel">
